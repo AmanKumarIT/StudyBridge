@@ -1,0 +1,69 @@
+{
+  "US": {
+    "Computer Science": { "entry": 110000, "mid": 145000, "senior": 190000, "growth_rate": 0.08 },
+    "Data Science": { "entry": 105000, "mid": 140000, "senior": 180000, "growth_rate": 0.09 },
+    "Engineering": { "entry": 95000, "mid": 125000, "senior": 165000, "growth_rate": 0.07 },
+    "Business/MBA": { "entry": 120000, "mid": 160000, "senior": 220000, "growth_rate": 0.10 },
+    "Finance": { "entry": 100000, "mid": 135000, "senior": 185000, "growth_rate": 0.08 }
+  },
+  "UK": {
+    "Computer Science": { "entry": 55000, "mid": 75000, "senior": 100000, "growth_rate": 0.06 },
+    "Data Science": { "entry": 52000, "mid": 72000, "senior": 95000, "growth_rate": 0.07 },
+    "Engineering": { "entry": 48000, "mid": 65000, "senior": 88000, "growth_rate": 0.06 },
+    "Business/MBA": { "entry": 65000, "mid": 90000, "senior": 130000, "growth_rate": 0.08 },
+    "Finance": { "entry": 60000, "mid": 85000, "senior": 120000, "growth_rate": 0.07 }
+  },
+  "Canada": {
+    "Computer Science": { "entry": 80000, "mid": 110000, "senior": 145000, "growth_rate": 0.07 },
+    "Data Science": { "entry": 78000, "mid": 105000, "senior": 140000, "growth_rate": 0.08 },
+    "Engineering": { "entry": 72000, "mid": 95000, "senior": 125000, "growth_rate": 0.06 },
+    "Business/MBA": { "entry": 85000, "mid": 115000, "senior": 160000, "growth_rate": 0.08 },
+    "Finance": { "entry": 75000, "mid": 100000, "senior": 135000, "growth_rate": 0.07 }
+  },
+  "Germany": {
+    "Computer Science": { "entry": 58000, "mid": 78000, "senior": 105000, "growth_rate": 0.05 },
+    "Data Science": { "entry": 55000, "mid": 75000, "senior": 100000, "growth_rate": 0.06 },
+    "Engineering": { "entry": 52000, "mid": 70000, "senior": 95000, "growth_rate": 0.05 },
+    "Business/MBA": { "entry": 62000, "mid": 85000, "senior": 120000, "growth_rate": 0.06 },
+    "Finance": { "entry": 58000, "mid": 78000, "senior": 108000, "growth_rate": 0.05 }
+  },
+  "Australia": {
+    "Computer Science": { "entry": 72000, "mid": 95000, "senior": 130000, "growth_rate": 0.06 },
+    "Data Science": { "entry": 70000, "mid": 92000, "senior": 125000, "growth_rate": 0.07 },
+    "Engineering": { "entry": 65000, "mid": 88000, "senior": 118000, "growth_rate": 0.06 },
+    "Business/MBA": { "entry": 78000, "mid": 105000, "senior": 145000, "growth_rate": 0.07 },
+    "Finance": { "entry": 70000, "mid": 92000, "senior": 125000, "growth_rate": 0.06 }
+  },
+  "Singapore": {
+    "Computer Science": { "entry": 65000, "mid": 90000, "senior": 120000, "growth_rate": 0.07 },
+    "Data Science": { "entry": 62000, "mid": 85000, "senior": 115000, "growth_rate": 0.08 },
+    "Engineering": { "entry": 58000, "mid": 78000, "senior": 105000, "growth_rate": 0.06 },
+    "Business/MBA": { "entry": 72000, "mid": 100000, "senior": 140000, "growth_rate": 0.08 },
+    "Finance": { "entry": 68000, "mid": 92000, "senior": 128000, "growth_rate": 0.07 }
+  },
+  "Switzerland": {
+    "Computer Science": { "entry": 95000, "mid": 125000, "senior": 165000, "growth_rate": 0.05 },
+    "Data Science": { "entry": 90000, "mid": 120000, "senior": 158000, "growth_rate": 0.06 },
+    "Engineering": { "entry": 88000, "mid": 115000, "senior": 150000, "growth_rate": 0.05 },
+    "Business/MBA": { "entry": 105000, "mid": 140000, "senior": 190000, "growth_rate": 0.06 },
+    "Finance": { "entry": 100000, "mid": 130000, "senior": 175000, "growth_rate": 0.05 }
+  },
+  "currency_to_usd": {
+    "US": 1.0,
+    "UK": 1.27,
+    "Canada": 0.74,
+    "Germany": 1.08,
+    "Australia": 0.66,
+    "Singapore": 0.74,
+    "Switzerland": 1.12
+  },
+  "living_costs_annual_usd": {
+    "US": { "low": 15000, "mid": 22000, "high": 35000 },
+    "UK": { "low": 12000, "mid": 18000, "high": 28000 },
+    "Canada": { "low": 12000, "mid": 18000, "high": 25000 },
+    "Germany": { "low": 10000, "mid": 14000, "high": 20000 },
+    "Australia": { "low": 14000, "mid": 20000, "high": 30000 },
+    "Singapore": { "low": 12000, "mid": 18000, "high": 25000 },
+    "Switzerland": { "low": 18000, "mid": 28000, "high": 40000 }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hdfc-credila",
+    "name": "HDFC Credila",
+    "logo": "🏦",
+    "type": "NBFC",
+    "interest_rate_min": 9.5,
+    "interest_rate_max": 12.5,
+    "max_loan_amount_inr": 10000000,
+    "min_loan_amount_inr": 100000,
+    "processing_fee_pct": 1.0,
+    "tenure_min_years": 5,
+    "tenure_max_years": 15,
+    "collateral_required": false,
+    "collateral_threshold_inr": 7500000,
+    "moratorium_months": 24,
+    "countries_covered": ["US", "UK", "Canada", "Australia", "Germany", "Singapore", "Switzerland"],
+    "features": ["No collateral up to ₹75L", "Quick 5-day processing", "Pre-visa disbursement"],
+    "eligibility_criteria": {
+      "min_gpa": 6.0,
+      "accepted_degrees": ["B.Tech", "B.E.", "B.Sc", "BCA", "B.Com", "BA", "M.Tech", "MBA"],
+      "min_family_income_inr": 300000,
+      "co_applicant_required": true
+    }
+  },
+  {
+    "id": "sbi-education",
+    "name": "SBI Education Loan",
+    "logo": "🏛️",
+    "type": "Bank",
+    "interest_rate_min": 8.5,
+    "interest_rate_max": 10.5,
+    "max_loan_amount_inr": 15000000,
+    "min_loan_amount_inr": 200000,
+    "processing_fee_pct": 0.5,
+    "tenure_min_years": 5,
+    "tenure_max_years": 15,
+    "collateral_required": false,
+    "collateral_threshold_inr": 750000,
+    "moratorium_months": 12,
+    "countries_covered": ["US", "UK", "Canada", "Australia", "Germany", "Singapore", "Switzerland"],
+    "features": ["Lowest interest rates", "Government-backed", "Tax benefits u/s 80E"],
+    "eligibility_criteria": {
+      "min_gpa": 5.0,
+      "accepted_degrees": ["B.Tech", "B.E.", "B.Sc", "BCA", "B.Com", "BA", "M.Tech", "MBA"],
+      "min_family_income_inr": 200000,
+      "co_applicant_required": true
+    }
+  },
+  {
+    "id": "prodigy-finance",
+    "name": "Prodigy Finance",
+    "logo": "🌍",
+    "type": "Fintech",
+    "interest_rate_min": 7.5,
+    "interest_rate_max": 14.0,
+    "max_loan_amount_inr": 20000000,
+    "min_loan_amount_inr": 500000,
+    "processing_fee_pct": 0.0,
+    "tenure_min_years": 7,
+    "tenure_max_years": 20,
+    "collateral_required": false,
+    "collateral_threshold_inr": 0,
+    "moratorium_months": 6,
+    "countries_covered": ["US", "UK", "Canada", "Australia", "Singapore"],
+    "features": ["No collateral required", "No co-signer needed", "Rates based on future earning potential"],
+    "eligibility_criteria": {
+      "min_gpa": 7.0,
+      "accepted_degrees": ["B.Tech", "B.E.", "B.Sc", "MBA"],
+      "min_family_income_inr": 0,
+      "co_applicant_required": false
+    }
+  },
+  {
+    "id": "mpower-finance",
+    "name": "MPOWER Financing",
+    "logo": "⚡",
+    "type": "Fintech",
+    "interest_rate_min": 8.0,
+    "interest_rate_max": 13.5,
+    "max_loan_amount_inr": 8500000,
+    "min_loan_amount_inr": 400000,
+    "processing_fee_pct": 0.0,
+    "tenure_min_years": 5,
+    "tenure_max_years": 10,
+    "collateral_required": false,
+    "collateral_threshold_inr": 0,
+    "moratorium_months": 6,
+    "countries_covered": ["US", "Canada"],
+    "features": ["No cosigner required", "Fixed interest rates", "Quick online application"],
+    "eligibility_criteria": {
+      "min_gpa": 6.5,
+      "accepted_degrees": ["B.Tech", "B.E.", "B.Sc", "BCA", "MBA"],
+      "min_family_income_inr": 0,
+      "co_applicant_required": false
+    }
+  },
+  {
+    "id": "auxilo-finserve",
+    "name": "Auxilo Finserve",
+    "logo": "🎓",
+    "type": "NBFC",
+    "interest_rate_min": 10.0,
+    "interest_rate_max": 13.0,
+    "max_loan_amount_inr": 7500000,
+    "min_loan_amount_inr": 100000,
+    "processing_fee_pct": 1.5,
+    "tenure_min_years": 3,
+    "tenure_max_years": 12,
+    "collateral_required": false,
+    "collateral_threshold_inr": 5000000,
+    "moratorium_months": 18,
+    "countries_covered": ["US", "UK", "Canada", "Australia", "Germany"],
+    "features": ["Flexible repayment", "Partial disbursement", "Doorstep service"],
+    "eligibility_criteria": {
+      "min_gpa": 5.5,
+      "accepted_degrees": ["B.Tech", "B.E.", "B.Sc", "BCA", "B.Com", "BA"],
+      "min_family_income_inr": 250000,
+      "co_applicant_required": true
+    }
+  }
+]
