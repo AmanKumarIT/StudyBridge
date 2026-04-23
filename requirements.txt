@@ -27,7 +27,7 @@ chromadb==0.5.5
 scikit-learn==1.5.1
 xgboost==2.1.0
 numpy==1.26.4
-pandas==2.2.2
+# pandas==2.2.2
 shap==0.45.1
 joblib==1.4.2
 
