@@ -1,0 +1,33 @@
+.page { padding: calc(var(--navbar-height) + 2rem) 0 4rem; min-height: 100vh; }
+.title { font-size: var(--font-4xl); font-weight: 900; margin-bottom: var(--space-3); }
+.sub { color: var(--text-secondary); font-size: var(--font-lg); margin-bottom: var(--space-8); }
+
+.eligCard { max-width: 900px; padding: var(--space-8); }
+
+.scoreSection { display: grid; grid-template-columns: 280px 1fr; gap: var(--space-6); margin-top: var(--space-8); }
+.scoreCard { display: flex; flex-direction: column; align-items: center; padding: var(--space-8) !important; }
+
+.loanSummary { padding: var(--space-6) !important; }
+.summaryRow { display: flex; justify-content: space-between; padding: var(--space-3) 0; border-bottom: 1px solid var(--border-color); font-size: var(--font-sm); }
+.summaryRow:last-child { border-bottom: none; }
+
+.offerGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: var(--space-6); }
+.offerCard { display: flex; flex-direction: column; padding: var(--space-6) !important; }
+.offerHeader { display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.offerLogo { width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--bg-glass-hover); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+.offerName { font-weight: 700; font-size: var(--font-lg); margin-bottom: var(--space-1); }
+
+.offerStats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); margin-bottom: var(--space-5); }
+.offerLabel { display: block; font-size: var(--font-xs); color: var(--text-muted); margin-bottom: 2px; }
+.offerValue { font-weight: 700; font-size: var(--font-sm); }
+
+.offerFeatures { flex: 1; margin-bottom: var(--space-5); }
+.featureItem { font-size: var(--font-sm); color: var(--text-secondary); padding: var(--space-1) 0; }
+
+.offerFooter { display: flex; justify-content: space-between; align-items: center; padding-top: var(--space-4); border-top: 1px solid var(--border-color); }
+.moratorium { font-size: var(--font-xs); color: var(--text-muted); }
+
+@media (max-width: 768px) {
+  .scoreSection { grid-template-columns: 1fr; }
+  .offerGrid { grid-template-columns: 1fr; }
+}

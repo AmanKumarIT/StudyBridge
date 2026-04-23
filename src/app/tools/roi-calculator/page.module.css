@@ -1,0 +1,13 @@
+.page { padding-top: calc(var(--navbar-height) + 2rem); padding-bottom: 4rem; }
+.title { font-size: var(--font-4xl); font-weight: 800; margin-bottom: var(--space-3); }
+.sub { color: var(--text-secondary); margin-bottom: var(--space-8); }
+.layout { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); align-items: start; }
+.results { display: flex; flex-direction: column; gap: var(--space-5); }
+.resultGrid { display: grid; grid-template-columns: repeat(2,1fr); gap: var(--space-4); }
+.barChart { display: flex; gap: var(--space-4); align-items: flex-end; height: 200px; padding-top: var(--space-4); }
+.bar { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+.barFill { width: 100%; background: var(--gradient-primary); border-radius: var(--radius-sm) var(--radius-sm) 0 0; min-height: 20px; transition: height 0.5s ease; }
+.barLabel { font-size: var(--font-xs); font-weight: 700; margin-top: var(--space-2); }
+.barYear { font-size: var(--font-xs); color: var(--text-muted); }
+.costRow { display: flex; justify-content: space-between; padding: var(--space-3) 0; border-bottom: 1px solid var(--border-color); font-size: var(--font-sm); }
+@media (max-width: 1024px) { .layout { grid-template-columns: 1fr; } }

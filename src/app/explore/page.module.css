@@ -1,0 +1,28 @@
+.page { padding-top: calc(var(--navbar-height) + 2rem); padding-bottom: 4rem; }
+.title { font-size: var(--font-4xl); font-weight: 800; margin-bottom: var(--space-3); }
+.sub { color: var(--text-secondary); margin-bottom: var(--space-8); }
+.filters { display: flex; gap: var(--space-4); align-items: center; flex-wrap: wrap; margin-bottom: var(--space-8); }
+.tags { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.tag {
+  padding: var(--space-2) var(--space-4); border-radius: var(--radius-full);
+  background: var(--bg-glass); border: 1px solid var(--border-color);
+  color: var(--text-secondary); font-size: var(--font-xs); font-weight: 500;
+  cursor: pointer; transition: all var(--transition-fast); font-family: var(--font-family);
+}
+.tag:hover { border-color: var(--border-hover); color: var(--text-primary); }
+.tagActive { background: rgba(108,99,255,0.15); border-color: var(--primary); color: var(--primary-light); }
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: var(--space-5); }
+.card { padding: var(--space-5); }
+.cardTop { display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3); }
+.cardName { font-size: var(--font-lg); font-weight: 700; }
+.cardLoc { font-size: var(--font-xs); color: var(--text-muted); margin-top: var(--space-1); }
+.matchBadge {
+  width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: var(--gradient-primary); font-weight: 800; font-size: var(--font-sm); flex-shrink: 0;
+}
+.programs { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-4); }
+.cardStats { display: grid; grid-template-columns: repeat(3,1fr); gap: var(--space-3); margin-bottom: var(--space-4); text-align: center; }
+.statLabel { display: block; font-size: var(--font-xs); color: var(--text-muted); margin-bottom: 2px; }
+.statVal { display: block; font-size: var(--font-sm); font-weight: 600; }
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }

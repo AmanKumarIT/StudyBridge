@@ -1,0 +1,56 @@
+.page { padding: calc(var(--navbar-height) + 2rem) 0 4rem; min-height: 100vh; }
+.title { font-size: var(--font-4xl); font-weight: 900; margin-bottom: var(--space-3); }
+.sub { color: var(--text-secondary); font-size: var(--font-lg); margin-bottom: var(--space-8); }
+
+.setupCard { max-width: 700px; margin: 0 auto; padding: var(--space-10); }
+
+.progressHeader {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: var(--space-6); background: var(--bg-glass); border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg); margin-bottom: var(--space-6);
+}
+.progressInfo h3 { margin-bottom: var(--space-1); }
+
+.categoryLegend {
+  display: flex; gap: var(--space-6); flex-wrap: wrap; margin-bottom: var(--space-8);
+  padding: var(--space-4) var(--space-6); background: var(--bg-glass);
+  border-radius: var(--radius-md); border: 1px solid var(--border-color);
+}
+.legendItem { display: flex; align-items: center; gap: var(--space-2); font-size: var(--font-sm); color: var(--text-secondary); }
+.legendDot { width: 10px; height: 10px; border-radius: 50%; }
+
+.timeline { position: relative; padding-left: var(--space-4); }
+
+.milestoneItem {
+  display: flex; gap: var(--space-5); cursor: pointer;
+  transition: all var(--transition-base);
+}
+.milestoneItem:hover .milestoneCard { border-color: var(--border-hover); box-shadow: var(--shadow-glow); }
+
+.milestoneConnector { display: flex; flex-direction: column; align-items: center; min-width: 24px; }
+.milestoneDot {
+  width: 24px; height: 24px; border-radius: 50%; border: 3px solid;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-primary); z-index: 1; flex-shrink: 0;
+  transition: all var(--transition-base);
+}
+.milestoneLine { width: 2px; flex: 1; background: var(--border-color); margin: var(--space-1) 0; }
+
+.milestoneCard {
+  flex: 1; margin-bottom: var(--space-4); border-left: 3px solid transparent;
+  padding: var(--space-5) !important;
+}
+.milestoneCard:hover { transform: translateY(-1px) !important; }
+
+.milestoneHeader { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-2); }
+.milestoneIcon { font-size: 1.5rem; }
+.milestoneTitle { font-weight: 700; font-size: var(--font-base); margin-bottom: var(--space-1); }
+.milestoneDesc { color: var(--text-secondary); font-size: var(--font-sm); line-height: 1.5; }
+
+.milestoneDone .milestoneCard { opacity: 0.7; }
+.milestoneDone .milestoneTitle { text-decoration: line-through; }
+
+@media (max-width: 640px) {
+  .progressHeader { flex-direction: column; gap: 1rem; text-align: center; }
+  .categoryLegend { justify-content: center; }
+}
